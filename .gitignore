@@ -1,0 +1,8 @@
+/**/*
+!/**/
+!/**/*.c
+!/**/*.h
+!/*
+
+# Ignore IDE files
+.vscode/
